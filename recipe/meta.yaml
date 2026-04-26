@@ -1,12 +1,12 @@
-{% set version = "1.2.0" %}
+{% set version = "1.5.0" %}
 
 package:
   name: casaconfig
   version: {{ version }}
 
 source:
-  url: https://github.com/casangi/casaconfig/archive/refs/tags/v.{{ version }}-1.tar.gz
-  sha256: 891f563a28af8e7748b384c74c7571159b8fae5c234579934d3ef1e278990c7f
+  url: https://github.com/casangi/casaconfig/archive/refs/tags/v{{ version }}-1.tar.gz
+  sha256: 0dbcad9fc87bf294f5e11723251194eb3d1168a3d74be9daab371a4d0861794a
   patches:
     - datadirs.patch
 
